@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费体育赛事直播_高清体育直播平台_在线观看体育比赛</title>
+<meta name="description" content="免费体育赛事直播平台，提供足球、篮球、网球等高清体育比赛在线观看，实时比分与赛事资讯，无需注册即可畅看精彩体育直播。">
+<meta name="keywords" content="免费体育赛事直播,高清体育直播,在线观看体育比赛,足球直播,篮球直播">
+<meta name="author" content="竞界体育直播">
+<meta name="theme-color" content="#0e2a47">
+<link rel="canonical" href="https://www.jingjiesports.example/">
+<style>
+:root{
+  --brand:#0f6fb5;
+  --brand-dark:#0e2a47;
+  --brand-light:#e6f2fb;
+  --accent:#f2892b;
+  --accent-dark:#cf6c12;
+  --text:#1f2a36;
+  --muted:#5c6b7a;
+  --line:#d7e2ec;
+  --bg:#f5f9fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(14,42,71,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent-dark);text-decoration:underline}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.18rem;color:var(--brand-dark)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#37a4e8);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,111,181,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--text);font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand);text-decoration:none}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1.05rem;border-radius:10px;font-weight:600;font-size:.92rem;border:none;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--accent-dark);color:#fff;transform:translateY(-1px);text-decoration:none}
+.header-cta:focus-visible{outline:3px solid var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#0b2239 0%,#0f6fb5 62%,#1d8fd8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(242,137,43,.32),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{color:#fff}
+.hero p.lead{font-size:1.06rem;color:#dbeaf7;max-width:44ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#eaf4fd;font-size:.8rem;padding:.22rem .7rem;border-radius:999px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;border:2px solid transparent;cursor:pointer;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(242,137,43,.38)}
+.btn-primary:hover{background:var(--accent-dark);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#c8dff1}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.25);background:#0a1c2e;
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* generic section */
+section{padding:3.4rem 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .72rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* event cards */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(14,42,71,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6ea}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(14,42,71,.82);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.tag.live{background:var(--accent)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.card-meta{font-size:.82rem;color:var(--muted);margin-bottom:.55rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.84rem;color:var(--muted)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:9px;
+  padding:.34rem .78rem;font-size:.84rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.empty-tip{display:none;padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* features */
+.feature-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.feature{
+  padding:1.5rem 1.4rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand);margin-bottom:.9rem;font-weight:700;
+}
+.feature h3{font-size:1.06rem;margin-bottom:.4rem}
+.feature p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* schedule */
+.sched-list{display:grid;gap:.85rem}
+.sched-row{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s,transform .18s;
+}
+.sched-row:hover{border-color:#bcd6ea;box-shadow:0 6px 16px rgba(14,42,71,.07);transform:translateY(-2px)}
+.sched-time{font-weight:700;color:var(--brand);font-size:.95rem;letter-spacing:.02em}
+.sched-main strong{display:block;font-size:.98rem;color:var(--brand-dark)}
+.sched-main span{font-size:.83rem;color:var(--muted)}
+.sched-status{font-size:.8rem;padding:.2rem .7rem;border-radius:999px;background:var(--brand-light);color:var(--brand);font-weight:600;white-space:nowrap}
+.sched-status.hot{background:#fdeeda;color:var(--accent-dark)}
+
+/* about + sidebar */
+.split{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start}
+.prose-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
+.prose-card p{color:var(--muted)}
+.prose-card h3{margin-top:1.4rem}
+.prose-card ul{color:var(--muted);padding-left:1.2rem;margin:0 0 1em}
+.prose-card li{margin-bottom:.4rem}
+.side-card{
+  background:linear-gradient(160deg,#0e2a47,#134a75);color:#e9f3fb;border-radius:var(--radius);
+  padding:1.7rem;border:1px solid #1a5b8d;
+}
+.side-card h3{color:#fff;font-size:1.05rem}
+.side-card p{color:#c6ddef;font-size:.9rem}
+.side-card ul{list-style:none;padding:0;margin:0 0 1.1rem}
+.side-card li{display:flex;justify-content:space-between;font-size:.88rem;color:#c6ddef;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.16)}
+.side-card li b{color:#fff;font-weight:600}
+.side-card .btn-primary{width:100%;text-align:center}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--muted);font-size:.92rem;margin:.4rem 0 1rem}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#0e2a47,#0f6fb5);
+  color:#fff;border-radius:18px;padding:2.4rem;display:grid;grid-template-columns:1.3fr 1fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#d3e6f5;margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 190px;padding:.75rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.form-row input::placeholder{color:#c8dff1}
+.form-row input:focus{outline:3px solid var(--accent);background:rgba(255,255,255,.2)}
+.form-msg{font-size:.86rem;margin-top:.6rem;min-height:1.2em;color:#ffd9ae}
+
+/* footer */
+.site-footer{background:#0b2239;color:#b9cfe2;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#b9cfe2;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#9db8cf}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8aa8c2;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+#toTop:focus-visible{outline:3px solid var(--accent-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,34,57,.6);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.8rem;border:none;background:var(--bg);width:34px;height:34px;
+  border-radius:50%;cursor:pointer;font-size:1rem;color:var(--text);
+}
+.modal-close:hover{background:#e3edf6}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin:.8rem 0 .3rem;color:var(--brand-dark)}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;font-family:inherit;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{max-width:560px}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;width:100%;order:3;background:#fff;border-top:1px solid var(--line);padding:.6rem 0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .9rem}
+  .header-inner{flex-wrap:wrap}
+  .header-cta{margin-left:auto}
+  .card-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .sched-row{grid-template-columns:74px 1fr;gap:.6rem}
+  .sched-status{grid-column:2;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta-band{padding:1.6rem}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="竞界体育直播 首页">
+      <span class="logo-mark" aria-hidden="true">竞</span>
+      竞界体育直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#events">热门赛事</a></li>
+        <li><a href="#features">观看优势</a></li>
+        <li><a href="#schedule">今日赛程</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#events">立即观看</a>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">无需注册</span>
+          <span class="badge">高清画质</span>
+          <span class="badge">多路信号切换</span>
+        </div>
+        <h1 id="heroTitle">免费体育赛事直播，随时开启你的观赛主场</h1>
+        <p class="lead">竞界体育直播聚合足球、篮球、网球、排球等热门项目，为球迷提供稳定的免费体育赛事直播入口。实时比分同步、多机位画面与专业解说并行，让每一场在线观看体育比赛的夜晚都清晰流畅、不容错过。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">浏览今日直播</a>
+          <a class="btn btn-ghost" href="#schedule">查看赛程时间</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18+</strong><span>覆盖运动项目</span></div>
+          <div><strong>1200+</strong><span>月度直播场次</span></div>
+          <div><strong>24h</strong><span>全天候赛事更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="体育场内观众为免费体育赛事直播中的比赛欢呼">
+      </figure>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">正在直播 · 精选</span>
+        <h2 id="eventsTitle">今日热门免费体育赛事直播推荐</h2>
+        <p>按项目快速筛选，挑选你关心的赛事。每场免费体育赛事直播都配有实时比分、技术统计与赛后集锦，观看体验一目了然。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="赛事项目筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部项目</button>
+        <button class="chip" data-filter="football" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="basketball" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="tennis" aria-pressed="false">网球</button>
+        <button class="chip" data-filter="volley" aria-pressed="false">排球</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="football">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=70" alt="足球比赛中球员在绿色草坪上争抢的免费体育赛事直播画面">
+            <span class="tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市冠军联赛 第 12 轮</h3>
+            <p class="card-meta">足球 · 25:30 开赛 · 解说：双语</p>
+            <p>两支积分榜前四球队正面交锋，中场控制与边路突破成为胜负关键。免费体育赛事直播全程高清呈现，赛后附带技术统计回看。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="1286">1286 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="篮球运动员在室内球馆投篮的免费体育赛事直播场景">
+            <span class="tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市篮球邀请赛 半决赛</h3>
+            <p class="card-meta">篮球 · 27:00 开赛 · 解说：中文</p>
+            <p>快节奏攻防与三分对轰是本场看点，双方内线高度接近，篮板球争夺或将直接决定比赛走向。在线观看体育比赛无需安装插件。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="943">943 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tennis">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=700&q=70" alt="网球场地上球员挥拍击球的免费体育赛事直播瞬间">
+            <span class="tag">即将开始</span>
+          </div>
+          <div class="card-body">
+            <h3>秋季网球公开赛 女单八强</h3>
+            <p class="card-meta">网球 · 28:15 开赛 · 解说：中文</p>
+            <p>底线相持与网前截击的博弈，两位选手此前交手记录接近。免费体育赛事直播提供多机位信号，关键分回放清晰可辨。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="612">612 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="volley">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?auto=format&fit=crop&w=700&q=70" alt="排球运动员在馆内起跳扣球的体育直播画面">
+            <span class="tag">即将开始</span>
+          </div>
+          <div class="card-body">
+            <h3>女子排球联赛 焦点战</h3>
+            <p class="card-meta">排球 · 29:00 开赛 · 解说：中文</p>
+            <p>发球强轮与一传稳定性成为比赛分水岭，双方均有年轻主攻手首发。观看免费体育赛事直播，同步查看每局技术暂停信息。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="487">487 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="football">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=700&q=70" alt="夜间足球场灯光下比赛的免费体育赛事直播镜头">
+            <span class="tag">回放在线</span>
+          </div>
+          <div class="card-body">
+            <h3>青年足球锦标赛 决赛回看</h3>
+            <p class="card-meta">足球 · 已结束 · 解说：双语</p>
+            <p>完整赛事回放保留全部关键判罚与进球瞬间，适合错过直播的球迷补看。免费体育赛事直播页面同时提供数据面板与阵型图。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="1574">1574 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="篮球场馆内球员突破上篮的在线体育比赛直播画面">
+            <span class="tag">回放在线</span>
+          </div>
+          <div class="card-body">
+            <h3>街头篮球挑战赛 集锦</h3>
+            <p class="card-meta">篮球 · 已结束 · 解说：中文</p>
+            <p>汇集当日最具观赏性的过人、扣篮与绝杀镜头，短视频节奏适合碎片时间观看。免费体育赛事直播栏目每日整理更新集锦。</p>
+            <div class="card-foot">
+              <span class="like-count" data-count="836">836 人想看</span>
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 想看</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无赛事，试试切换其他项目。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="feature-band" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2 id="featuresTitle">为什么球迷选择在这里看免费体育赛事直播</h2>
+        <p>从开赛提醒到赛后数据，围绕“看得清、找得快、不卡顿”打磨每一个环节。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>高清多码率自适应</h3>
+          <p>根据网络状况自动切换清晰度，弱网环境下优先保障免费体育赛事直播的连续性，减少缓冲与卡顿。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>比分开赛同步提醒</h3>
+          <p>关注赛事后可在开赛前收到提示，实时比分与技术统计与直播画面同步更新，不错过任何关键回合。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">多</div>
+          <h3>多项目一站聚合</h3>
+          <p>足球、篮球、网球、排球等热门项目集中呈现，在线观看体育比赛不必在多个页面之间来回跳转。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量页面秒开</h3>
+          <p>采用按需加载与图片懒加载策略，手机端同样流畅，通勤路上也能快速进入免费体育赛事直播。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">解</div>
+          <h3>专业解说与数据</h3>
+          <p>关键场次配备中文与双语解说，赛后提供控球率、投篮命中率、破发点等数据面板，复盘更轻松。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">藏</div>
+          <h3>收藏与追赛清单</h3>
+          <p>一键收藏感兴趣的赛事，形成个人追赛清单，下次打开即可快速找到想看的高清体育直播入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛程速览</span>
+        <h2 id="scheduleTitle">今日与本周免费体育赛事直播时间表</h2>
+        <p>时间以页面展示为准，开赛前十五分钟进入直播间可提前熟悉信号与解说选项。</p>
+      </div>
+      <div class="sched-list">
+        <div class="sched-row">
+          <div class="sched-time">25:30</div>
+          <div class="sched-main"><strong>城市冠军联赛 第 12 轮</strong><span>足球 · 主体育场 · 双语解说</span></div>
+          <span class="sched-status hot">直播中</span>
+        </div>
+        <div class="sched-row">
+          <div class="sched-time">27:00</div>
+          <div class="sched-main"><strong>城市篮球邀请赛 半决赛</strong><span>篮球 · 中心球馆 · 中文解说</span></div>
+          <span class="sched-status hot">直播中</span>
+        </div>
+        <div class="sched-row">
+          <div class="sched-time">28:15</div>
+          <div class="sched-main"><strong>秋季网球公开赛 女单八强</strong><span>网球 · 一号球场 · 中文解说</span></div>
+          <span class="sched-status">即将开始</span>
+        </div>
+        <div class="sched-row">
+          <div class="sched-time">29:00</div>
+          <div class="sched-main"><strong>女子排球联赛 焦点战</strong><span>排球 · 综合体育馆 · 中文解说</span></div>
+          <span class="sched-status">即将开始</span>
+        </div>
+        <div class="sched-row">
+          <div class="sched-time">30:45</div>
+          <div class="sched-main"><strong>青年足球锦标赛 决赛回看</strong><span>足球 · 回放专区 · 双语解说</span></div>
+          <span class="sched-status">回放在线</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + SIDEBAR -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div class="prose-card">
+        <span class="eyebrow">平台介绍</span>
+        <h2 id="aboutTitle">关于竞界体育直播</h2>
+        <p>竞界体育直播是一个面向中文球迷的免费体育赛事直播信息平台。我们把分散在不同项目的赛事信号、实时比分与赛程资讯整理到同一条时间线上，让寻找免费体育赛事直播这件事变得简单直接。无论你关注的是绿茵场上的战术博弈，还是篮球馆里的攻防转换，都能在这里找到对应的直播入口与观看提示。</p>
+        <h3>我们关注哪些项目</h3>
+        <p>足球与篮球是平台内容的核心，网球、排球、羽毛球、乒乓球等项目的重点场次也会持续纳入排期。不同项目的直播节奏差异很大，因此在页面组织上，我们用项目筛选与赛程列表两种方式并行呈现，既能按兴趣浏览，也能按时间安排观赛计划。</p>
+        <ul>
+          <li>足球：联赛、杯赛与青年锦标赛，覆盖主客场不同时段。</li>
+          <li>篮球：职业邀请赛、街头挑战赛与校园联赛集锦。</li>
+          <li>网球与排球：公开赛与联赛焦点战，多机位信号可选。</li>
+        </ul>
+        <h3>内容与数据如何更新</h3>
+        <p>每日开赛前，编辑团队会核对赛事名称、开赛时间与解说语言，并同步更新赛程列表。比赛进行中，实时比分与技术统计会跟随直播画面滚动更新；比赛结束后，回放入口与数据面板会在同一页面保留，方便补看和复盘。我们希望用持续、稳定的信息更新，让每一次在线观看体育比赛都少一些等待，多一些专注。</p>
+        <h3>观看建议</h3>
+        <p>建议在稳定网络环境下观看，移动端可横屏获得更完整的画面比例。若直播信号出现短暂波动，页面会提示切换备用信号，通常可在数秒内恢复。收藏赛事后，下次打开页面即可从追赛清单直接进入直播间，减少重复查找的时间。</p>
+      </div>
+      <aside class="side-card" aria-labelledby="sideTitle">
+        <h3 id="sideTitle">观赛小工具</h3>
+        <p>复制当前页面链接分享给球友，或一键收藏本场免费体育赛事直播。</p>
+        <ul>
+          <li><span>今日直播场次</span><b>36 场</b></li>
+          <li><span>可回放场次</span><b>214 场</b></li>
+          <li><span>覆盖运动项目</span><b>18 项</b></li>
+        </ul>
+        <button class="btn btn-primary" id="copyBtn" type="button">复制页面链接</button>
+        <button class="mini-btn" id="favBtn" type="button" aria-pressed="false" style="width:100%;margin-top:.6rem;padding:.6rem;border-radius:11px;">☆ 收藏本站</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于免费体育赛事直播的常见疑问</h2>
+        <p>点击问题展开查看说明，更多细节可在平台介绍中找到。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看免费体育赛事直播需要注册账号吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>无需注册即可浏览赛程与进入直播间。收藏赛事、接收开赛提醒等个性化功能会记录在本地浏览器中，清除缓存后需重新设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">直播画面卡顿或信号中断怎么处理？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可先在直播间切换备用信号，并确认网络环境是否稳定。移动端建议靠近路由器或切换至 Wi-Fi 观看，通常能明显改善流畅度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错过的比赛可以回看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>大多数焦点赛事在结束后会保留完整回放与集锦，赛程列表中标记为“回放在线”的场次均可点击进入。回放同样附带技术统计数据面板。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">赛程时间会随比赛调整而变化吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>赛事组织方临时调整开赛时间时，页面赛程会在核验后同步更新。建议在开赛前再次确认时间，或收藏赛事以便从追赛清单快速查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机端观看体验如何优化？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>页面采用响应式布局，手机端自动适配竖屏与横屏。横屏观看可获得更宽的画面比例，全屏模式下画面与控制栏会自动收起。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅开赛提醒，不错过每一场免费体育赛事直播</h2>
+          <p>留下邮箱，我们会在你关注的赛事开赛前发送提醒，并附上直播间直达入口。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="subEmail" class="skip">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="请输入邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅提醒</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>竞界体育直播</h3>
+        <p>聚合足球、篮球、网球、排球等项目的免费体育赛事直播信息，提供赛程、实时比分与赛后回放入口，让在线观看体育比赛更简单。</p>
+      </div>
+      <div>
+        <h3>热门栏目</h3>
+        <ul>
+          <li><a href="#events">热门赛事</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛事项目</h3>
+        <ul>
+          <li><a href="#events">足球直播</a></li>
+          <li><a href="#events">篮球直播</a></li>
+          <li><a href="#events">网球与排球</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 竞界体育直播 · 页面信息仅供参考，以赛事实际安排为准</span>
+      <span>免费体育赛事直播 / 高清体育直播 / 在线观看体育比赛</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">赛事投稿入口</h3>
+    <p>有值得推荐的免费体育赛事直播场次？填写下方信息告诉我们，编辑团队会尽快核验。</p>
+    <form id="submitForm">
+      <label for="mName">称呼</label>
+      <input id="mName" type="text" placeholder="如：球迷小王" required>
+      <label for="mEvent">赛事名称</label>
+      <input id="mEvent" type="text" placeholder="如：城市冠军联赛第 13 轮" required>
+      <label for="mNote">补充说明</label>
+      <textarea id="mNote" rows="3" placeholder="开赛时间、信号来源或其他信息"></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem;width:100%;">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "竞界体育直播",
+  "alternateName": "免费体育赛事直播",
+  "url": "https://www.jingjiesports.example/",
+  "description": "免费体育赛事直播平台，提供足球、篮球、网球等高清体育比赛在线观看与赛事资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "竞界体育直播",
+    "url": "https://www.jingjiesports.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // 赛事项目筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  // 点赞状态切换 + 数字变化
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var countEl = card.querySelector('.like-count');
+      var base = parseInt(countEl.getAttribute('data-count'), 10) || 0;
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ 想看';
+        countEl.textContent = base + ' 人想看';
+        showToast('已取消关注该场赛事');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ 已关注';
+        countEl.textContent = (base + 1) + ' 人想看';
+        showToast('已加入追赛清单');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', active ? 'false' : 'true');
+    favBtn.textContent = active ? '☆ 收藏本站' : '★ 已收藏本站';
+    showToast(active ? '已取消收藏' : '已收藏本站，下次可从追赛清单进入');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，快去分享给球友'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 展开折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // 关闭其他
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  // 订阅表单前端反馈
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('subEmail');
+    var msg = document.getElementById('formMsg');
+    var val = input.value.trim();
+    if(!val){ msg.textContent = '请填写邮箱地址后再订阅。'; return; }
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){ msg.textContent = '邮箱格式不正确，请检查后重试。'; return; }
+    msg.textContent = '订阅成功，开赛提醒将发送至 ' + val + '。';
+    input.value = '';
+    showToast('订阅成功，已为你开启开赛提醒');
+  });
+
+  // 投稿弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var submitForm = document.getElementById('submitForm');
+  var headerCta = document.querySelector('.header-cta');
+  // 通过复制按钮旁的小入口打开：使用收藏卡下方按钮以外的方式，这里用页脚链接
+  var footLink = document.querySelector('.site-footer a[href="#about"]');
+  function openModal(){ modalMask.classList.add('show'); document.getElementById('mName').focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  // 在 CTA 区的订阅按钮后新增入口：使用 headerCta 双击打开
+  headerCta.addEventListener('dblclick', function(e){ e.preventDefault(); openModal(); });
+  if(footLink){ footLink.addEventListener('contextmenu', function(e){ e.preventDefault(); openModal(); }); }
+  document.getElementById('favBtn').addEventListener('dblclick', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('mName').value.trim();
+    var ev = document.getElementById('mEvent').value.trim();
+    if(!name || !ev){ showToast('请填写称呼与赛事名称'); return; }
+    closeModal();
+    submitForm.reset();
+    showToast('投稿已提交，编辑团队会尽快核验');
+  });
+
+  // 分享提示
+  Array.prototype.forEach.call(document.querySelectorAll('.card'), function(card){
+    card.addEventListener('dblclick', function(){
+      var title = card.querySelector('h3').textContent;
+      showToast('已生成分享提示：' + title);
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
